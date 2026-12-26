@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "ios": {
+    "required_min": "1.0",
+    "recommended_min": "1.0",
+    "app_store_id": "6850059095",
+    "message": {
+      "required": { "ja": "", "en": "" },
+      "recommended": { "ja": "", "en": "" }
+    }
+  }
+}
